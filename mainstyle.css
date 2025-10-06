@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(139, 123, 139);
+    font-family: verdana, geneva,tahoma,sans-serif;
+    width: 80%;
+    margin: auto;
+}
+
+.sectionstyle{
+    width:55%;
+    height: 80%;
+    float: left;
+    margin-left:8px;
+
+}
+.image{
+    width: 35%;
+    margin: auto;
+    height: 40%;
+    float: right;
+
+    
+}
